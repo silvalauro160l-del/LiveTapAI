@@ -1,0 +1,26 @@
+LIVE TAP AI - COMO OBTER O APK (pelo GitHub, sem instalar nada)
+
+IMPORTANTE: a pasta ".github" e escondida em muitos celulares e gerenciadores de arquivos,
+entao ela pode nao aparecer na hora de enviar. Por isso o arquivo "build-apk.yml" tambem
+vem solto aqui na raiz. Siga os passos:
+
+1. Crie uma conta gratuita em github.com e um repositorio novo (pode ser privado).
+2. Envie TODOS os arquivos e pastas desta pasta para o repositorio:
+   botao "Add file" > "Upload files". Pode ignorar a pasta ".github" se ela nao aparecer.
+3. Crie o arquivo do workflow (so se a pasta .github nao tiver subido):
+   a) Em "Add file" > "Create new file".
+   b) No campo do nome, digite exatamente:  .github/workflows/build-apk.yml
+      (ao digitar as barras "/" o GitHub cria as pastas sozinho).
+   c) Abra o arquivo "build-apk.yml" desta pasta, copie TODO o conteudo e cole na caixa grande.
+   d) Clique em "Commit changes".
+4. Abra a aba "Actions". O "Gerar APK" roda sozinho (3 a 5 minutos). Se nao rodar,
+   clique em "Gerar APK" > "Run workflow". Espere ficar verde.
+5. Abra a aba "Releases" (lado direito da pagina do repositorio) e baixe LiveTapAI.apk.
+6. No celular, abra o LiveTapAI.apk e permita "instalar apps desconhecidos".
+
+Se o Actions ficar vermelho, abra a execucao com erro e me envie a mensagem.
+
+Pelo computador:
+- Windows: dois cliques em instalar.bat
+- Linux/macOS: ./instalar.sh
+- Android Studio: Build > Build APK(s)
